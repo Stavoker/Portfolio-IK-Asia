@@ -1,0 +1,112 @@
+.item {
+  display: grid;
+  grid-template-columns: 2.4rem minmax(0, 1fr) auto;
+  gap: 0.75rem 1rem;
+  align-items: center;
+  padding: 0.85rem 0.15rem;
+  border-top: 1px solid rgba(20, 20, 20, 0.16);
+  color: inherit;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.item:hover,
+.item:focus-visible,
+.item[data-active="true"] {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+
+.index {
+  color: var(--mute);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  font-variant-numeric: tabular-nums;
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+  min-width: 0;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 2.5vw, 2.55rem);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.item:hover .index,
+.item:focus-visible .index,
+.item[data-active="true"] .index {
+  color: var(--accent);
+}
+
+.item:hover .title,
+.item:focus-visible .title,
+.item[data-active="true"] .title {
+  transform: translateX(8px);
+}
+
+.category {
+  color: var(--mute);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.dot {
+  width: 0.72rem;
+  height: 0.72rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.arrow {
+  font-size: 0.95rem;
+  opacity: 0;
+  transform: translate(-6px, 4px);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.item:hover .dot,
+.item:focus-visible .dot,
+.item[data-active="true"] .dot {
+  background: var(--accent);
+  border-color: var(--accent);
+  transform: scale(1.08);
+}
+
+.item:hover .arrow,
+.item:focus-visible .arrow {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width: 680px) {
+  .item {
+    grid-template-columns: 2rem minmax(0, 1fr) auto;
+    gap: 0.55rem;
+  }
+
+  .title {
+    font-size: 1.45rem;
+  }
+}

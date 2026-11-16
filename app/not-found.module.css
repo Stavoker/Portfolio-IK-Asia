@@ -1,0 +1,30 @@
+.page {
+  display: grid;
+  align-content: end;
+  min-height: 100svh;
+  padding: calc(var(--nav-h) + 2rem) var(--pad) 3rem;
+}
+
+.kicker {
+  margin-bottom: 0.8rem;
+  color: var(--mute);
+  font-size: 0.74rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.page h1 {
+  max-width: 10ch;
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 8vw, 6.5rem);
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 0.88;
+}
+
+.page a {
+  width: fit-content;
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  text-underline-offset: 0.2em;
+}
