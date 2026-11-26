@@ -9,6 +9,7 @@ type ImagePlaceholderProps = {
   tone?: Tone;
   src?: string;
   alt?: string;
+  objectPosition?: string;
   className?: string;
 };
 
@@ -18,6 +19,7 @@ export function ImagePlaceholder({
   tone = "mid",
   src,
   alt,
+  objectPosition,
   className,
 }: ImagePlaceholderProps) {
   const classNames = [styles.frame, styles[tone], className]
@@ -38,6 +40,7 @@ export function ImagePlaceholder({
           fill
           sizes="(max-width: 800px) 100vw, 42vw"
           className={styles.image}
+          style={objectPosition ? { objectPosition } : undefined}
         />
       ) : (
         <>

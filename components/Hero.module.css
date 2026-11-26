@@ -47,7 +47,7 @@
   font-family: var(--font-display);
   font-size: clamp(3.15rem, 12.6vw, 11.6rem);
   font-weight: 800;
-  letter-spacing: -0.075em;
+  letter-spacing: -0.05em;
   line-height: 0.76;
   text-transform: lowercase;
 }
@@ -177,6 +177,14 @@
   .intro,
   .name {
     align-self: start;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero {
+    justify-content: flex-start;
+    min-height: auto;
+    padding-top: 150px;
   }
 }
 

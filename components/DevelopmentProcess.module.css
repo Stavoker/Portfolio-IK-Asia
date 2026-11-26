@@ -35,7 +35,7 @@
   font-family: var(--font-display);
   font-size: clamp(3.2rem, 7vw, 6.2rem);
   font-weight: 800;
-  letter-spacing: -0.065em;
+  letter-spacing: -0.04em;
   line-height: 0.84;
 }
 
@@ -102,10 +102,8 @@
 }
 
 .stage[data-side="end"] .numWrap::before {
-  right: 6%;
+  right: 4%;
   left: auto;
-  background-color: #d3cdc3;
-  transform: rotate(7deg);
 }
 
 .num {
@@ -124,13 +122,14 @@
 .stage[data-side="end"] .num {
   color: transparent;
   -webkit-text-stroke: 1.5px var(--accent);
+  transform: translateY(-0.28em);
 }
 
 .copy h3 {
   font-family: var(--font-display);
   font-size: clamp(1.7rem, 2.8vw, 2.55rem);
   font-weight: 700;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.02em;
   line-height: 1;
 }
 
@@ -178,20 +177,38 @@
     padding-left: 1.3rem;
   }
 
-  .stage[data-side="end"] .copy,
-  .stage[data-side="end"] .numWrap {
+  .stage[data-side="end"] .copy {
     order: 0;
     text-align: left;
     justify-self: start;
+  }
+
+  .stage[data-side="end"] .numWrap {
+    order: 0;
+    text-align: left;
+    justify-self: stretch;
+    width: 100%;
+    container-type: normal;
+  }
+
+  .stage[data-side="end"] .num {
+    transform: none;
+  }
+
+  .stage[data-side="end"] .num::before {
+    content: none;
   }
 
   .stage[data-side="end"] .copy p {
     margin-left: 0;
   }
 
+  .numWrap::before,
   .stage[data-side="end"] .numWrap::before {
+    content: "";
+    left: 0;
     right: auto;
-    left: 4%;
+    width: 100%;
   }
 
   .num {

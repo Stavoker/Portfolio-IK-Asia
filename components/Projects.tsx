@@ -1,23 +1,10 @@
-"use client";
-
-import Link from "next/link";
-import { useState } from "react";
+import Image from "next/image";
 import { groupProjectsByYear, projects, type Project } from "@/data/projects";
-import { ImagePlaceholder } from "./ImagePlaceholder";
 import { ProjectItem } from "./ProjectItem";
 import { Reveal } from "./Reveal";
 import styles from "./Projects.module.css";
 
-const hoverCopy: Record<string, string> = {
-  "yuliadevs-course":
-    "Educational platform design focused on structured learning experience.",
-  behance: "Presentation and case study design for creative portfolio.",
-  coworking: "Website design for searching and booking coworking spaces.",
-  "alara-dashboard": "Product dashboard interface with clear data hierarchy.",
-  "future-tech": "Concept design exploring future technology interfaces.",
-  "stream-vibe": "Mobile streaming experience with modern visual language.",
-  "modern-wallet-app": "Mobile wallet application focused on clarity and speed.",
-};
+const R5_SITE = "https://r5studio.tech/index.html";
 
 export function Projects() {
   const groups = groupProjectsByYear();
@@ -53,6 +40,10 @@ export function Projects() {
           </div>
         ))}
       </div>
+      <div className={styles.bridge} aria-hidden="true" />
+      <Reveal>
+        <R5Studio />
+      </Reveal>
     </section>
   );
 }
@@ -66,10 +57,6 @@ function ProjectYear({
   items: Project[];
   side: "start" | "end";
 }) {
-  const resting = items.find((project) => project.showOnHome) ?? items[0];
-  const [activeId, setActiveId] = useState<string | null>(null);
-  const shownId = activeId ?? resting?.id;
-
   return (
     <article className={styles.group} data-side={side}>
       <div className={styles.fabric} aria-hidden="true" />
@@ -79,54 +66,49 @@ function ProjectYear({
             <span>Year</span>
             <strong>{year}</strong>
           </p>
-          <ol
-            className={styles.list}
-            onMouseLeave={() => setActiveId(null)}
-            onBlur={(event) => {
-              const next = event.relatedTarget;
-              if (!(next instanceof Node) || !event.currentTarget.contains(next)) {
-                setActiveId(null);
-              }
-            }}
-          >
-            {items.map((project, index) => {
-              const shown = project.id === shownId;
-
-              return (
-                <li
-                  key={project.id}
-                  className={styles.entry}
-                  onMouseEnter={() => setActiveId(project.id)}
-                >
-                  <ProjectItem
-                    project={project}
-                    index={index}
-                    active={activeId === project.id}
-                    onHover={() => setActiveId(project.id)}
-                  />
-                  {shown ? (
-                    <div className={styles.previewSlot}>
-                      <p className={styles.previewCopy}>{hoverCopy[project.slug]}</p>
-                      <Link
-                        href={`/projects/${project.slug}`}
-                        className={styles.previewLink}
-                      >
-                        <ImagePlaceholder
-                          key={project.id}
-                          label="Project Preview"
-                          ratio="16 / 10"
-                          src={project.preview.src}
-                          alt={`${project.title} preview`}
-                          tone="light"
-                        />
-                        <span className={styles.caption}>{project.title}</span>
-                      </Link>
-                    </div>
-                  ) : null}
-                </li>
-              );
-            })}
+          <ol className={styles.list}>
+            {items.map((project, index) => (
+              <li key={project.id} className={styles.entry}>
+                <ProjectItem project={project} index={index} />
+              </li>
+            ))}
           </ol>
+        </div>
+      </div>
+    </article>
+  );
+}
+
+function R5Studio() {
+  return (
+    <article className={styles.group} data-side="end">
+      <div className={styles.fabric} aria-hidden="true" />
+      <div className={styles.sheet}>
+        <div className={styles.studio}>
+          <h3 className={styles.studioTitle}>
+            <Image
+              src="/images/projects/R5 Studio Logo.png"
+              alt="R5 Studio"
+              width={5586}
+              height={1092}
+              className={styles.logo}
+            />
+          </h3>
+          <p className={styles.studioRole}>Co-founded design studio</p>
+          <p className={styles.studioText}>
+            Together with my colleague we founded R5 Studio — a design studio focused
+            on modern digital products and thoughtful interfaces.
+          </p>
+          <a
+            className={styles.visit}
+            href={R5_SITE}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Visit website
+            <span aria-hidden="true">→</span>
+            <span className={styles.srOnly}> (opens in a new tab)</span>
+          </a>
         </div>
       </div>
     </article>

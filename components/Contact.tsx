@@ -10,8 +10,13 @@ export function Contact() {
         <Reveal>
           <div className={styles.gallery}>
             <div className={styles.paper}>
-              <ImagePlaceholder label="Image Placeholder" ratio="4 / 5" tone="mid" />
-              <ImagePlaceholder label="Image Placeholder" ratio="16 / 10" tone="light" />
+              <ImagePlaceholder
+                label="Profile Photo"
+                ratio="3 / 4"
+                tone="mid"
+                src="/images/projects/photo_2.jpg"
+                alt={site.name}
+              />
             </div>
             <span className={styles.clip} aria-hidden="true" />
           </div>

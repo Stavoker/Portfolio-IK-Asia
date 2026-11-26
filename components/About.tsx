@@ -24,7 +24,13 @@ export function About() {
       <Reveal>
         <div className={styles.grid}>
           <figure className={styles.portrait}>
-            <ImagePlaceholder label="Profile Photo" ratio="3 / 4" tone="mid" />
+            <ImagePlaceholder
+              label="Profile Photo"
+              ratio="3 / 4"
+              tone="mid"
+              src="/images/projects/photo_1.jpg"
+              alt={site.name}
+            />
             <figcaption>{site.name}</figcaption>
           </figure>
           <div className={styles.copy}>
@@ -34,7 +40,14 @@ export function About() {
               {facts.map((fact) => (
                 <div key={fact.label}>
                   <dt>{fact.label}</dt>
-                  <dd>{fact.value}</dd>
+                  <dd>
+                    {fact.value.split("\n").map((line, index) => (
+                      <span key={line}>
+                        {index > 0 ? <br /> : null}
+                        {line}
+                      </span>
+                    ))}
+                  </dd>
                 </div>
               ))}
               <div>

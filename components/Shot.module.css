@@ -1,0 +1,74 @@
+.shot {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.shift {
+  transform: translateY(var(--shift, 0px));
+}
+
+.corner {
+  transform: translate(var(--corner-x, 0%), var(--corner-y, 0%));
+}
+
+.cover {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: #e6e3dc;
+  transform: scaleY(0);
+  transform-origin: 50% 0%;
+  pointer-events: none;
+}
+
+.media img {
+  width: 100%;
+  height: auto;
+  transform: scale(1);
+}
+
+.shot.pending .cover {
+  transform: scaleY(1);
+}
+
+.shot.pending .media img {
+  opacity: 0;
+  transform: scale(1.04);
+}
+
+.shot.in .cover {
+  transform: scaleY(0);
+  transition: transform 0.95s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--delay, 0ms);
+}
+
+.shot.in .media img {
+  opacity: 1;
+  transform: scale(1);
+  transition:
+    opacity 0.7s ease,
+    transform 1.05s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--delay, 0ms);
+}
+
+.shot.in:hover .media img {
+  transform: scale(1.015);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shift,
+  .cover,
+  .media img,
+  .shot.pending .media img,
+  .shot.in .media img,
+  .shot.in:hover .media img {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .cover {
+    display: none;
+  }
+}
