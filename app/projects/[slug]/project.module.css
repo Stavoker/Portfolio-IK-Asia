@@ -112,14 +112,6 @@
   gap: clamp(0.85rem, 2vw, 1.35rem);
 }
 
-.stage[data-anchor="corner"] {
-  justify-items: end;
-  align-items: end;
-  padding-right: 0;
-  padding-bottom: 0;
-  overflow: hidden;
-}
-
 .stage[data-layout="pair"] > :first-child {
   margin-top: 1.75rem;
 }
