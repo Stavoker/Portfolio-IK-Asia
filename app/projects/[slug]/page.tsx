@@ -19,6 +19,13 @@ type ProjectParams = {
   params: Promise<{ slug: string }>;
 };
 
+const CORNER_MOCKUPS: Record<string, { x: string; y: string }> = {
+  "/images/projects/Yudaev's course/Yudaev's course 1.png": { x: "0%", y: "0%" },
+  "/images/projects/Alara dashboard/Alara dashboard 3.png": { x: "0%", y: "0%" },
+  "/images/projects/Future Tech/Future Tech 2.png": { x: "0%", y: "0%" },
+  "/images/projects/Dark RP/Dark RP 2.png": { x: "0%", y: "0.1%" },
+};
+
 const IMAGE_PLACE: Record<string, string> = {
   "/images/projects/Behance/Behance 2.png": "bleed-bottom",
   "/images/projects/Alara dashboard/Alara dashboard 2.png": "flush-right",
@@ -111,16 +118,20 @@ async function ProjectContent({ params }: ProjectParams) {
 
             if (shots.length === 0) return null;
 
+            const corner = shots.some((image) => image.src in CORNER_MOCKUPS);
+
             return (
               <div
                 key={shots.map((image) => image.src).join("|")}
                 className={styles.stage}
                 data-layout={block.layout}
+                data-anchor={corner ? "corner" : undefined}
               >
                 {shots.map((image, shotIndex) => (
                   <Shot
                     key={image.src}
                     delay={block.layout === "pair" ? shotIndex * 80 : 0}
+                    align={CORNER_MOCKUPS[image.src]}
                     place={IMAGE_PLACE[image.src]}
                   >
                     <Image
@@ -147,13 +158,13 @@ async function ProjectContent({ params }: ProjectParams) {
 function frameSizes(layout: FigureLayout) {
   switch (layout) {
     case "medium":
-      return "(max-width: 720px) 100vw, 62vw";
+      return "(max-width: 720px) 78vw, 500px";
     case "narrow":
-      return "(max-width: 720px) 68vw, 36vw";
+      return "(max-width: 720px) 62vw, 280px";
     case "pair":
-      return "(max-width: 720px) 100vw, 48vw";
+      return "(max-width: 720px) 86vw, 340px";
     default:
-      return "(max-width: 720px) 100vw, 80vw";
+      return "(max-width: 720px) 86vw, 640px";
   }
 }
 
