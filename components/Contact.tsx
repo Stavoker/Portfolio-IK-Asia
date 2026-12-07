@@ -53,9 +53,6 @@ export function Contact() {
                 </li>
               ))}
             </ul>
-            <p className={styles.arrow} aria-hidden="true">
-              ←
-            </p>
           </div>
         </Reveal>
       </div>

@@ -146,16 +146,6 @@
   border-bottom-color: var(--accent);
 }
 
-.arrow {
-  margin: 1.4rem 0 0;
-  font-family: var(--font-display);
-  font-size: clamp(4.4rem, 10vw, 8rem);
-  font-weight: 700;
-  letter-spacing: -0.08em;
-  line-height: 0.8;
-  text-align: right;
-}
-
 .footer {
   display: flex;
   flex-wrap: wrap;
@@ -196,11 +186,6 @@
 
   .paper {
     transform: rotate(-1.4deg);
-  }
-
-  .arrow {
-    text-align: left;
-    font-size: 4.2rem;
   }
 
   .clip {

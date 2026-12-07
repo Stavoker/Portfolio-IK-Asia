@@ -37,13 +37,13 @@ export type GalleryRow = {
 
 const FRAME_LAYOUTS: Record<string, FrameLayout[]> = {
   "yuliadevs-course": ["wide", "wide"],
-  behance: ["pair", "pair", "wide"],
+  behance: ["wide", "wide"],
   coworking: ["medium", "medium", "narrow"],
   "alara-dashboard": ["wide", "wide", "wide"],
   "future-tech": ["wide", "medium", "narrow"],
   "stream-vibe": ["wide", "wide", "narrow"],
   "modern-wallet-app": ["medium", "medium", "narrow"],
-  "dark-rp": ["wide", "wide", "wide", "medium"],
+  "dark-rp": ["wide", "wide", "wide"],
   hoplite: ["wide", "medium"],
   paymore: ["medium", "wide", "medium"],
   ddc: ["wide", "wide", "wide"],

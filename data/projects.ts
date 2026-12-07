@@ -98,7 +98,6 @@ export const projects: Project[] = [
     images: [
       { id: "behance-1", label: "Project Preview", ratio: "16 / 9" },
       { id: "behance-2", label: "Image Placeholder", ratio: "3 / 4" },
-      { id: "behance-3", label: "Image Placeholder", ratio: "16 / 10" },
     ],
     content: {
       eyebrow: "Works created specifically for Behance — UI/UX design",
@@ -106,7 +105,7 @@ export const projects: Project[] = [
         "Four Behance studies from an internship: BLAME!, Akira, Sludge Life, and Trainspotting.",
       role: "UI/UX Designer",
       story: [
-        { type: "figure", layout: "pair", images: [0, 1] },
+        { type: "figure", layout: "wide", images: [0] },
         {
           type: "copy",
           paragraphs: [
@@ -115,7 +114,7 @@ export const projects: Project[] = [
             "These projects are not commercial — I used them as a way to improve my skills and expand my portfolio. It was important for me not only to repeat familiar techniques, but also to learn to find my own solutions.",
           ],
         },
-        { type: "figure", layout: "wide", images: [2] },
+        { type: "figure", layout: "wide", images: [1] },
       ],
     },
   },
@@ -383,7 +382,6 @@ export const projects: Project[] = [
       { id: "dark-rp-1", label: "Project Preview", ratio: "16 / 10" },
       { id: "dark-rp-2", label: "Image Placeholder", ratio: "16 / 9" },
       { id: "dark-rp-3", label: "Image Placeholder", ratio: "2 / 1" },
-      { id: "dark-rp-4", label: "Image Placeholder", ratio: "4 / 3" },
     ],
     content: {
       eyebrow: "Garry’s Mod server statistics platform — Product / Dashboard",
@@ -414,7 +412,6 @@ export const projects: Project[] = [
             "The same visual system carries into Shelves, the server’s library of guides. Cards group roleplay, gangs, weapons, and staff documentation, with filters and a short activity feed so players can find a topic without leaving the dashboard.",
           ],
         },
-        { type: "figure", layout: "medium", images: [3] },
       ],
     },
   },

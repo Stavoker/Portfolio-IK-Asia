@@ -158,13 +158,13 @@ async function ProjectContent({ params }: ProjectParams) {
 function frameSizes(layout: FigureLayout) {
   switch (layout) {
     case "medium":
-      return "(max-width: 720px) 78vw, 500px";
+      return "(max-width: 720px) 100vw, 62vw";
     case "narrow":
-      return "(max-width: 720px) 62vw, 280px";
+      return "(max-width: 720px) 68vw, 36vw";
     case "pair":
-      return "(max-width: 720px) 86vw, 340px";
+      return "(max-width: 720px) 100vw, 48vw";
     default:
-      return "(max-width: 720px) 86vw, 640px";
+      return "(max-width: 720px) 100vw, 80vw";
   }
 }
 
