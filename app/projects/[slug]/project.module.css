@@ -6,6 +6,7 @@
   padding: calc(var(--nav-h) + 1.5rem) var(--pad) 3.5rem;
   background: #141414;
   color: #f4f1ea;
+  container-type: inline-size;
 }
 
 .page article {
@@ -94,68 +95,13 @@
 }
 
 .stage {
-  display: grid;
-  justify-items: center;
-  width: 100vw;
-  max-width: 100vw;
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
-  padding: clamp(1.4rem, 2.4vw, 2rem) clamp(0.75rem, 1.6vw, 1.4rem);
-  background-color: #e6e3dc;
-  background-image: radial-gradient(rgba(20, 20, 20, 0.045) 0.55px, transparent 0.65px);
-  background-size: 3px 3px;
-}
-
-.stage[data-layout="pair"] {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
-  gap: clamp(0.85rem, 2vw, 1.35rem);
-}
-
-.stage[data-layout="pair"] > :first-child {
-  margin-top: 1.75rem;
-}
-
-.stage[data-layout="wide"] > * {
-  width: 96%;
-}
-
-.stage[data-layout="medium"] > * {
-  width: 82%;
-}
-
-.stage[data-layout="narrow"] > * {
-  width: 58%;
-}
-
-.stage[data-layout="pair"] > * {
-  width: 100%;
-}
-
-.stage > [data-place="flush-right"] {
-  justify-self: end;
-  margin-right: calc(-1 * clamp(1rem, 3vw, 2.2rem));
-}
-
-.stage[data-layout="pair"] > [data-place="bleed-bottom"] {
-  grid-column: 1 / -1;
-  align-self: end;
-  width: calc(100% + 2 * clamp(1rem, 3vw, 2.2rem));
-  margin-left: calc(-1 * clamp(1rem, 3vw, 2.2rem));
-  margin-right: calc(-1 * clamp(1rem, 3vw, 2.2rem));
-  margin-bottom: calc(-1 * clamp(1.6rem, 3.6vw, 2.8rem));
-}
-
-.stage[data-layout="wide"] > [data-place="fill"] {
-  width: calc(100% + 2 * clamp(1rem, 3vw, 2.2rem));
-  margin: calc(-1 * clamp(1.6rem, 3.6vw, 2.8rem)) calc(-1 * clamp(1rem, 3vw, 2.2rem));
-}
-
-.stage[data-layout="medium"] > [data-place="larger"] {
-  width: 68.2%;
+  width: calc(100cqw + 2 * var(--pad));
+  margin-left: calc(50% - 50cqw - var(--pad));
+  margin-right: calc(50% - 50cqw - var(--pad));
 }
 
 .photo {
+  display: block;
   width: 100%;
   height: auto;
 }
@@ -221,31 +167,8 @@
     max-width: 8ch;
   }
 
-  .meta,
-  .stage[data-layout="pair"] {
+  .meta {
     grid-template-columns: 1fr;
-  }
-
-  .stage[data-layout="pair"] > :first-child {
-    margin-top: 0;
-  }
-
-  .stage[data-layout="wide"] > *,
-  .stage[data-layout="medium"] > * {
-    width: 100%;
-  }
-
-  .stage[data-layout="narrow"] > * {
-    width: 92%;
-  }
-
-  .stage > [data-place="flush-right"] {
-    justify-self: center;
-    margin-right: 0;
-  }
-
-  .stage[data-layout="medium"] > [data-place="larger"] {
-    width: 100%;
   }
 
   .pager {

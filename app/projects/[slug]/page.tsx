@@ -3,28 +3,18 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Shot } from "@/components/Shot";
 import { getProjectImages, type GalleryImage } from "@/data/project-images";
 import {
   getAdjacentProjects,
   getProject,
   projectYear,
   projects,
-  type FigureLayout,
   type Project,
 } from "@/data/projects";
 import styles from "./project.module.css";
 
 type ProjectParams = {
   params: Promise<{ slug: string }>;
-};
-
-const IMAGE_PLACE: Record<string, string> = {
-  "/images/projects/Behance/Behance 2.png": "bleed-bottom",
-  "/images/projects/Alara dashboard/Alara dashboard 2.png": "flush-right",
-  "/images/projects/Stream Vibe/Stream Vibe 2.png": "flush-right",
-  "/images/projects/PayMore/PayMore 2.png": "fill",
-  "/images/projects/PayMore/PayMore 3.png": "larger",
 };
 
 export function generateStaticParams() {
@@ -112,27 +102,24 @@ async function ProjectContent({ params }: ProjectParams) {
             if (shots.length === 0) return null;
 
             return (
-              <div
-                key={shots.map((image) => image.src).join("|")}
-                className={styles.stage}
-                data-layout={block.layout}
-              >
-                {shots.map((image, shotIndex) => (
-                  <Shot
+              <div key={shots.map((image) => image.src).join("|")} className={styles.stage}>
+                {shots.map((image) => (
+                  <Image
                     key={image.src}
-                    delay={block.layout === "pair" ? shotIndex * 80 : 0}
-                    place={IMAGE_PLACE[image.src]}
-                  >
-                    <Image
-                      src={image.src}
-                      alt={image.alt}
-                      width={image.width}
-                      height={image.height}
-                      sizes={frameSizes(block.layout)}
-                      priority={index === 0}
-                      className={styles.photo}
-                    />
-                  </Shot>
+                    src={image.src}
+                    alt={image.alt}
+                    width={image.width}
+                    height={image.height}
+                    sizes="100vw"
+                    priority={index === 0}
+                    className={styles.photo}
+                    style={{
+                      width: "100%",
+                      height: "auto",
+                      aspectRatio: `${image.width} / ${image.height}`,
+                      objectFit: "contain",
+                    }}
+                  />
                 ))}
               </div>
             );
@@ -142,19 +129,6 @@ async function ProjectContent({ params }: ProjectParams) {
       </article>
     </main>
   );
-}
-
-function frameSizes(layout: FigureLayout) {
-  switch (layout) {
-    case "medium":
-      return "(max-width: 720px) 100vw, 82vw";
-    case "narrow":
-      return "(max-width: 720px) 92vw, 58vw";
-    case "pair":
-      return "(max-width: 720px) 100vw, 48vw";
-    default:
-      return "(max-width: 720px) 100vw, 96vw";
-  }
 }
 
 function ProjectPager({
