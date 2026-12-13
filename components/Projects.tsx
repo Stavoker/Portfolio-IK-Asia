@@ -10,6 +10,12 @@ const R5_SITE = "https://r5studio.tech/index.html";
 export function Projects() {
   const groups = groupProjectsByYear();
   const count = String(projects.length).padStart(2, "0");
+  let running = 0;
+  const numbered = groups.map(([year, items]) => {
+    const start = running;
+    running += items.length;
+    return { year, items, start };
+  });
 
   return (
     <section className={styles.work} id="work" aria-labelledby="work-title">
@@ -26,16 +32,17 @@ export function Projects() {
         <p className={styles.count}>{count} works</p>
       </header>
       <div className={styles.groups}>
-        {groups.map(([year, items], groupIndex) => (
+        {numbered.map(({ year, items, start }, groupIndex) => (
           <div key={year}>
             <Reveal>
               <ProjectYear
                 year={year}
                 items={items}
+                start={start}
                 side={groupIndex % 2 === 0 ? "start" : "end"}
               />
             </Reveal>
-            {groupIndex < groups.length - 1 ? (
+            {groupIndex < numbered.length - 1 ? (
               <div className={styles.bridge} aria-hidden="true" />
             ) : null}
           </div>
@@ -52,10 +59,12 @@ export function Projects() {
 function ProjectYear({
   year,
   items,
+  start,
   side,
 }: {
   year: number;
   items: Project[];
+  start: number;
   side: "start" | "end";
 }) {
   return (
@@ -70,7 +79,7 @@ function ProjectYear({
           <ol className={styles.list}>
             {items.map((project, index) => (
               <li key={project.id} className={styles.entry}>
-                <ProjectItem project={project} index={index} />
+                <ProjectItem project={project} index={start + index} />
               </li>
             ))}
           </ol>

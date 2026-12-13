@@ -68,10 +68,10 @@ export const projects: Project[] = [
         { type: "figure", layout: "wide", images: [1] },
         {
           type: "copy",
-          title: "Project: NFT Market — landing page concept",
           paragraphs: [
-            "This project was completed as part of a free course on UI/UX design taught by Artem Yudaev. The task was to create the main landing page for an NFT platform.",
-            "The result is a bright and memorable concept that demonstrates skills in creating promotional landing pages, working with color, typography, and graphic accents. The project reflects the ability to combine digital culture trends with a user-friendly UI solution.",
+            "This project was completed as part of a free course on UI/UX design taught by Artem Yudaev. The main task was to design the primary landing page for an NFT platform, focusing on strong first impression and clear communication of the product idea.",
+            "The result is a bright and memorable concept that demonstrates skills in creating promotional landing pages, working with color, typography, and graphic accents. Special attention was given to visual hierarchy and the balance between expressive graphics and usability.",
+            "The project reflects the ability to combine current digital culture trends with a user-friendly UI solution, while keeping the interface readable and focused on the main call to action.",
           ],
         },
         { type: "figure", layout: "medium", images: [0] },
@@ -109,9 +109,9 @@ export const projects: Project[] = [
         {
           type: "copy",
           paragraphs: [
-            "This section contains four projects that I completed during my internship: BLAME!, Akira, Sludge Life, and Trainspotting.",
-            "Each project was an experiment for me with different visual techniques and tools. I tried new approaches to composition, typography, and color, and practiced adapting my style to different themes.",
-            "These projects are not commercial — I used them as a way to improve my skills and expand my portfolio. It was important for me not only to repeat familiar techniques, but also to learn to find my own solutions.",
+            "This section contains four projects completed during my internship: BLAME!, Akira, Sludge Life, and Trainspotting.",
+            "Each project was an experiment with different visual techniques and tools. I explored new approaches to composition, typography, and color, while practicing the ability to adapt my style to different themes and moods.",
+            "These works are not commercial. They were created as a way to improve practical skills and expand the range of visual solutions in my portfolio. The main goal was not only to apply familiar techniques, but also to learn how to find independent and more personal design decisions.",
           ],
         },
         { type: "figure", layout: "wide", images: [1] },
@@ -151,17 +151,16 @@ export const projects: Project[] = [
         {
           type: "copy",
           paragraphs: [
-            "This project is a website concept that helps users find and book coworking spaces in different cities. My goal was to make the service as user-friendly as possible: to enable people to quickly compare options based on location, price, and conditions, and book a space right away. In the process, I focused on a clean interface structure, intuitive navigation, and a clear visual hierarchy.",
-            "In the design, I emphasized minimalism and easy presentation of information: large cards with photos, accent buttons for actions. It was important to create a sense of transparency and trust, so I paid special attention to typography, color scheme, and the convenience of booking forms.",
+            "This project is a website concept that helps users find and book coworking spaces in different cities. The main goal was to make the service as clear and convenient as possible: people should be able to quickly compare options by location, price, and conditions, and complete a booking without friction.",
+            "The design focuses on a clean structure, intuitive navigation, and a clear visual hierarchy. Large photo cards, accent action buttons, and simplified information blocks help users understand the offer fast and feel confident in the service.",
           ],
         },
         { type: "figure", layout: "medium", images: [1] },
         {
           type: "copy",
           paragraphs: [
-            "The coworking space booking website is a project that offers a complete user experience from the home page to the completion of the booking. I started with an analysis: what is important to people when choosing a workspace? Photos, price, location, and ease of booking. These ideas formed the basis of the interface.",
-            "The home page is designed to offer a search function right away. At the UI level, I tried to strike a balance between functionality and minimalism so that the user would not get lost in the details.",
-            "This project allowed me to work more deeply with grids, typography, and forms, as well as try my hand at creating a more “lively” user scenario.",
+            "The home page is built around immediate search. At the interface level I aimed for a balance between functionality and minimalism, so that the user never feels lost in secondary details. Special attention was paid to typography, color, and the usability of booking forms.",
+            "This project allowed me to work more deeply with grids, forms, and real user scenarios, while building a more complete and “alive” product flow — from the first visit to the final booking confirmation.",
           ],
         },
         { type: "figure", layout: "medium", images: [2] },
@@ -199,17 +198,16 @@ export const projects: Project[] = [
         {
           type: "copy",
           paragraphs: [
-            "I developed a dashboard for Alara, an AI assistant at Fort Wise AI Solutions. The panel is used by clients to manage orders, communicate with users via WhatsApp, Telegram, Instagram, Facebook, and Viber, and transfer conversations to live operators if the AI can't handle them.",
-            "The main goal is to create a convenient and intuitive interface for different roles: clients, their teams, administrators, and operators.",
+            "I designed a dashboard for Alara, an AI assistant developed by Fort Wise AI Solutions. The panel is used by clients to manage orders, communicate with users through WhatsApp, Telegram, Instagram, Facebook and Viber, and transfer conversations to live operators when the AI cannot handle the request on its own.",
+            "The main goal was to create a convenient and intuitive interface for different roles: clients, their teams, administrators, and operators. Each role has its own level of access, which keeps processes transparent and easier to manage.",
           ],
         },
         { type: "figure", layout: "wide", images: [1] },
         {
           type: "copy",
           paragraphs: [
-            "One of my first commercial projects was a dashboard for Alara, an AI assistant developed by Fort Wise AI Solutions. The panel was created so that customers could manage orders, interact with their users via popular messengers (WhatsApp, Telegram, Instagram, Facebook, Viber), and connect live operators when the AI couldn't handle a request.",
-            "The main goal of the development was to combine different work scenarios in a single interface: from receiving orders and communicating with customers to monitoring the team's actions. To do this, a system of roles and access rights was built — customers, their employees, and system administrators have different levels of capabilities, which ensures transparency and simplifies the organization of processes.",
-            "My job was to create the dashboard interface. I thought through the navigation logic, visual separation of information, and emphasis on minimalism in data presentation. It was important that the panel remained easy to understand, but at the same time allowed quick navigation even with a large number of active chats and orders. As a result, the dashboard turned out to be functional, yet intuitive for end users.",
+            "This was one of my first commercial projects. I worked on navigation logic, visual separation of information, and a minimal approach to presenting large amounts of data. It was important that the dashboard stayed easy to understand even with many active chats and orders running at the same time.",
+            "As a result, the interface combines different work scenarios in one place — from receiving orders and messaging customers to monitoring team activity — while remaining functional and clear for everyday use.",
           ],
         },
         { type: "figure", layout: "medium", images: [2] },
@@ -248,18 +246,16 @@ export const projects: Project[] = [
         {
           type: "copy",
           paragraphs: [
-            "I created this project as a concept to develop an interface for an AI platform. The main idea was to create an interface for an AI platform where complex artificial intelligence functions are presented in a simple and understandable way.",
-            "I worked through the entire design cycle — from research and prototypes to final layouts in Figma, paying attention to modularity and a clean visual system.",
+            "I created this project as a concept for an AI platform interface. The core idea was to present complex artificial intelligence functions in a simple, understandable, and calm way.",
+            "I went through the full design cycle — from research and structure to prototypes and final layouts in Figma. Special attention was given to modularity and a clean visual system that could grow over time without losing consistency.",
           ],
         },
         { type: "figure", layout: "medium", images: [1] },
         {
           type: "copy",
           paragraphs: [
-            "The project was conceived as a research concept, where I wanted to focus on how the interface could simplify working with artificial intelligence technologies. I saw it as an opportunity to test my ideas and refine my approach to creating modern, user-friendly, and scalable solutions.",
-            "In the process, I went through the entire cycle: from analyzing user scenarios and building the structure to prototyping and creating the final layouts in Figma. I paid special attention to the modular design system so that the interface would remain cohesive and could be developed further.",
-            "The main focus was on combining advanced AI capabilities with ease of use: clear hierarchy, convenient navigation, visual lightness, and understandable feedback. Through iterations and refinements, I was able to build smoother user flows and make the interface intuitive.",
-            "This project became a platform for me to experiment and hone my practical skills, as well as allowing me to explore the topic of system and modular design in greater depth.",
+            "The project was treated as a research concept. I wanted to explore how an interface can reduce the feeling of complexity around AI tools and make advanced capabilities feel approachable. The focus stayed on clear hierarchy, convenient navigation, visual lightness, and understandable feedback.",
+            "Through iterations I refined the user flows and made the product feel more intuitive. This work became a practical exercise in system thinking, modular design, and building scalable interface foundations.",
           ],
         },
         { type: "figure", layout: "narrow", images: [2] },
@@ -297,17 +293,16 @@ export const projects: Project[] = [
         {
           type: "copy",
           paragraphs: [
-            "Stream Vibe is a streaming platform concept with a modern and user-friendly interface. The main idea was to make searching and viewing content as simple and intuitive as possible.",
-            "I worked through the entire process — from user research and prototypes to the final design in Figma, using a modular component system for flexibility and scalability.",
+            "Stream Vibe is a streaming platform concept with a modern and user-friendly interface. The main goal was to make searching and watching content as simple and intuitive as possible.",
+            "I worked through the full process — from user research and wireframes to detailed prototypes and final UI in Figma. A modular component system was used to keep the design flexible and easy to scale.",
           ],
         },
         { type: "figure", layout: "wide", images: [1] },
         {
           type: "copy",
           paragraphs: [
-            "During the project, I went through the entire UI/UX design cycle: from researching user scenarios and creating wireframes to highly detailed prototypes. In Figma, I put together a modular design system that ensured a consistent style and made it easy to scale the interface.",
-            "I paid special attention to visual hierarchy, clear navigation, and feedback at every step of the interaction. This helped reduce “noise” in the interface and made the platform more comfortable to use.",
-            "The project became a practice in a comprehensive approach to design for me: combining user research, atomic design, and systems thinking allowed me to build a holistic and modern product concept.",
+            "Strong attention was given to visual hierarchy, clear navigation, and feedback at every step of interaction. This helped reduce visual noise and made the platform feel more comfortable during longer use sessions.",
+            "The project became practice in a more complete product approach: combining research, atomic design principles, and system thinking to build a coherent and modern streaming experience.",
           ],
         },
         { type: "figure", layout: "narrow", images: [2] },
@@ -345,17 +340,16 @@ export const projects: Project[] = [
         {
           type: "copy",
           paragraphs: [
-            "Modern Wallet App is a concept for a modern financial application that combines traditional banking and cryptocurrency. Here you can register accounts, manage cards, make transfers, track statistics, and use integrations with games and other services.",
-            "I worked on creating a user-friendly interface with an emphasis on simplicity, security, and quick access to key features.",
+            "Modern Wallet App is a concept for a financial application that combines traditional banking features with cryptocurrency tools. Users can register accounts, manage cards, make transfers, track statistics, and use additional integrations.",
+            "The main idea was to create a simple yet functional interface for managing money in one place. The product includes key flows such as phone registration, card linking, transfers (including Ethereum and IBAN), statistics, settings, and even light game-related integrations.",
           ],
         },
         { type: "figure", layout: "medium", images: [1] },
         {
           type: "copy",
           paragraphs: [
-            "Modern Wallet App is a concept for a new generation of financial applications that combines the capabilities of banking services and cryptocurrencies. The main idea was to create a simple yet functional interface for managing finances in one place.",
-            "The app includes key features: registration via phone, card linking and removal, transfers (including Ethereum and IBAN), statistics tracking, account settings, and even game integration. In essence, it is similar to PayPal, but with advanced options for working with cryptocurrency.",
-            "During the development process, I focused on ensuring that the interface remained intuitive and understandable for a wide range of users. I developed a modular system in Figma, which allowed me to build a clear visual hierarchy, ensure scalability, and maintain a modern style.",
+            "In essence, the concept sits close to familiar fintech products, but with expanded options for working with crypto. During the design process I focused on keeping the interface understandable for a wide audience while still supporting more advanced actions.",
+            "A modular system was built in Figma to support clear hierarchy, scalability, and a consistent modern visual language across the whole product.",
           ],
         },
         { type: "figure", layout: "medium", images: [2] },
@@ -392,24 +386,22 @@ export const projects: Project[] = [
         {
           type: "copy",
           paragraphs: [
-            "I redesigned the user ecosystem for a Garry’s Mod server statistics platform from the ground up. Profiles, moderation tools, and the in-game store had grown into separate, hard-to-scan screens. The new system keeps them in one dark interface, with a fixed sidebar and a clear split between identity, stats, and actions.",
-            "The player profile is the center of that system. A banner and avatar sit above the Steam identity, rank, and gang, while time played, join date, and total bans read as a simple list. Recent bans stay on the same screen, so staff can judge an account without opening another page.",
+            "I redesigned the user ecosystem for a Garry’s Mod server statistics platform from the ground up. Profiles, moderation tools, and the in-game store had grown into separate, hard-to-scan screens. The new system brings them together in one dark interface, with a fixed sidebar and a clear split between identity, stats, and actions.",
+            "The player profile sits at the center of the product. A banner and avatar are placed above Steam identity, rank, and gang information, while time played, join date, and total bans are shown as a simple readable list. Recent bans stay on the same screen, so staff can evaluate an account without opening another page.",
           ],
         },
         { type: "figure", layout: "wide", images: [1] },
         {
           type: "copy",
           paragraphs: [
-            "The bans library is the heaviest screen in the product. Every row has to show the player, the admin, the length, the reason, and the current status, and the list is long enough that spacing and a repeated row structure matter more than decoration.",
-            "A colored edge separates permanent bans from timed ones, and search sits above the table so a name or Steam ID can be found without scrolling the full history. The same row structure repeats, which makes a large moderation log possible to scan.",
+            "The bans library is the heaviest screen in the product. Every row needs to show the player, the admin, the length, the reason, and the current status. Because the list can be long, spacing and a repeated row structure become more important than decoration. A colored edge separates permanent bans from timed ones, and search sits above the table so a name or Steam ID can be found quickly.",
           ],
         },
         { type: "figure", layout: "wide", images: [2] },
         {
           type: "copy",
           paragraphs: [
-            "The store is the other half of the platform. Buy Tokens keeps Steam ID, receipt email, token amount, and total cost in one form, with PayPal as the single primary action. Recent payments stay beside the form so a purchase is never separated from the account history.",
-            "The same visual system carries into Shelves, the server’s library of guides. Cards group roleplay, gangs, weapons, and staff documentation, with filters and a short activity feed so players can find a topic without leaving the dashboard.",
+            "The store forms the other half of the platform. Buy Tokens keeps Steam ID, receipt email, token amount, and total cost in one focused form, with PayPal as the primary action. Recent payments remain visible next to the form so a purchase is never separated from account history. The same visual system continues into Shelves, the library of server guides, where cards group roleplay, gangs, weapons, and staff documentation.",
           ],
         },
       ],
@@ -444,9 +436,10 @@ export const projects: Project[] = [
         {
           type: "copy",
           paragraphs: [
-            "I redesigned Hoplite, a platform for live debate and real-time audience interaction. The product had to do two jobs at once: explain the idea to new anchors, and give viewers a clear way to follow a live panel and back a side.",
-            "The landing page is built as a direct pitch. A large headline, three short arguments, and a verified-anchor count sit on one screen, with a single path to apply. The type is editorial and the layout stays sparse, so the offer is readable before any product UI appears.",
-            "The live view is where that offer becomes a tool. Two anchors sit side by side, each with a running total of audience support, a send action, and a simple set of reactions. Viewer and anchor see the same panel, which keeps the debate and the voting in one place.",
+            "I redesigned Hoplite, a platform built for live debate and real-time audience interaction. The product needed to solve two tasks at once: clearly explain the idea to new anchors, and give viewers a simple way to follow a live panel and support a side.",
+            "The landing page is designed as a direct pitch. A large headline, three short arguments, and a verified-anchor count sit on one screen, with a single clear path to apply. The typography is editorial and the layout stays sparse, so the offer remains readable before any product interface appears.",
+            "The live view is where the concept becomes a working tool. Two anchors are placed side by side, each with a running total of audience support, a send action, and a simple set of reactions. Viewer and anchor see the same panel, which keeps the debate and the voting experience in one shared space.",
+            "The redesign focused on clarity, speed of understanding, and reducing unnecessary complexity around live interaction.",
           ],
         },
         { type: "figure", layout: "medium", images: [1] },
@@ -484,16 +477,16 @@ export const projects: Project[] = [
         {
           type: "copy",
           paragraphs: [
-            "PayMore is a device trade-in business, and the work covered both the public site and the tools behind it. I designed the internal Free-Quote CRM, where staff appraise a device, account for repair cost, and set buyback and resale prices. The same project included the customer site, from the first visit through the trade-in path.",
-            "The public side had to sell the service as clearly as the CRM calculates it. The Toronto launch materials lead with the offer to sell a console or a device for cash, and keep the store, the team, and the next step visible on the first screen.",
+            "PayMore is a device trade-in business, and the work covered both the public website and the internal tools behind it. I designed the Free-Quote CRM used by staff to appraise devices, account for repair costs, and set buyback and resale prices. The same project included the customer-facing site, from the first visit through the full trade-in path.",
+            "The public side had to communicate the offer as clearly as the CRM calculates it. The Toronto launch materials lead with the ability to sell a console or device for cash, while keeping the store, the team, and the next step visible on the first screen.",
           ],
         },
         { type: "figure", layout: "wide", images: [1] },
         {
           type: "copy",
           paragraphs: [
-            "The website is organized around what people actually bring in. Categories cover phones, tablets, consoles, audio, and accessories, each with a direct route into the items available to buy or trade. The navigation splits Trade and Buy so a visitor does not have to guess which path they are on.",
-            "Alongside the site, I designed the promotional set: posters for wearables and iPads, a store card for the Yonge Street location, and a wide banner for the electronics counter. They reuse the same green, type, and product photography so the ads and the website read as one brand.",
+            "The website is organized around what people actually bring in. Categories cover phones, tablets, consoles, audio, and accessories, each with a direct route into the available items. Navigation is split between Trade and Buy so visitors immediately understand which path they are on.",
+            "Alongside the site, I also designed the promotional set: posters for wearables and iPads, a store card for the Yonge Street location, and a wide banner for the electronics counter. They reuse the same green, type, and product photography so the ads and the website feel like one consistent brand.",
           ],
         },
         { type: "figure", layout: "medium", images: [2] },
@@ -530,16 +523,16 @@ export const projects: Project[] = [
         {
           type: "copy",
           paragraphs: [
-            "DDC is a website designed from scratch for Dzyuba Dental Clinic. The clinic needed a full public site: a homepage, consultation booking, a price list, doctor profiles, and a page about the clinic. The first screen had to establish the place and offer a booking action before anything else.",
-            "The homepage opens on the treatment room and the team, with the clinic name and a single button to book a consultation. Navigation stays in a dark bar — services, prices, doctors, and contact — so the main paths are available from every page.",
+            "DDC is a website designed from scratch for Dzyuba Dental Clinic. The clinic needed a full public presence: homepage, consultation booking, price list, doctor profiles, and a page about the clinic. The first screen had to establish trust and offer a clear booking action before anything else.",
+            "The homepage opens on the treatment room and the team, with the clinic name and a single primary button to book a consultation. Navigation stays in a dark bar with the main paths — services, prices, doctors, and contact — available from every page.",
           ],
         },
         { type: "figure", layout: "wide", images: [1] },
         {
           type: "copy",
           paragraphs: [
-            "Below the hero, the site explains how the clinic works. Four short points cover precision, a transparent treatment plan, the look of the result, and how the patient is looked after. Each one is a small circle with an icon, set over a photograph of the clinic, so the values stay tied to the room.",
-            "The doctors page uses the same tone. Portraits, names, and roles sit in a row, with a short note on the team and a link to the full list. The aim was a calm, trustworthy structure: enough information to choose a doctor, and a booking path that stays easy to find.",
+            "Below the hero, the site explains how the clinic works through four short points: precision, a transparent treatment plan, the quality of the result, and patient care. Each point is presented as a small circle with an icon, placed over a photograph of the clinic, so the values stay connected to the real space.",
+            "The doctors page continues the same calm tone. Portraits, names, and roles are arranged clearly, with a short note about the team and a path to the full list. The overall goal was a trustworthy structure: enough information to choose a doctor, and a booking flow that remains easy to find at any moment.",
           ],
         },
         { type: "figure", layout: "wide", images: [2] },
