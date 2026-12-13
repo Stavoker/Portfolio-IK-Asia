@@ -48,7 +48,7 @@
   font-size: clamp(3.15rem, 12.6vw, 11.6rem);
   font-weight: 800;
   letter-spacing: 0.05em;
-  color: #ffe400;
+  color: var(--accent);
   line-height: 0.76;
   text-transform: lowercase;
 }
