@@ -11,6 +11,7 @@ import {
   projects,
   type Project,
 } from "@/data/projects";
+import { IMAGE_QUALITY } from "@/lib/image";
 import styles from "./project.module.css";
 
 type ProjectParams = {
@@ -104,22 +105,23 @@ async function ProjectContent({ params }: ProjectParams) {
             return (
               <div key={shots.map((image) => image.src).join("|")} className={styles.stage}>
                 {shots.map((image) => (
-                  <Image
-                    key={image.src}
-                    src={image.src}
-                    alt={image.alt}
-                    width={image.width}
-                    height={image.height}
-                    sizes="100vw"
-                    priority={index === 0}
-                    className={styles.photo}
-                    style={{
-                      width: "100%",
-                      height: "auto",
-                      aspectRatio: `${image.width} / ${image.height}`,
-                      objectFit: "contain",
-                    }}
-                  />
+                  <div key={image.src} className={styles.shot}>
+                    <img
+                      src="/images/projects/fon-bg.webp"
+                      alt=""
+                      className={styles.photoBg}
+                    />
+                    <Image
+                      src={image.src}
+                      alt={image.alt}
+                      width={image.width}
+                      height={image.height}
+                      quality={IMAGE_QUALITY}
+                      sizes="100vw"
+                      priority={index === 0}
+                      className={`${styles.photo} ${photoPlacement(image.src)}`}
+                    />
+                  </div>
                 ))}
               </div>
             );
@@ -129,6 +131,40 @@ async function ProjectContent({ params }: ProjectParams) {
       </article>
     </main>
   );
+}
+
+function photoPlacement(src: string) {
+  const file = src.split("/").pop() ?? "";
+
+  if (file === "Behance 2.png" || file === "PayMore 2.png") {
+    return styles.photoFull;
+  }
+
+  if (file === "PayMore 3.png") {
+    return styles.photoGrow;
+  }
+
+  if (file === "Future Tech 2.png") {
+    return `${styles.photoRightLow} ${styles.photoGrow10}`;
+  }
+
+  if (file === "Stream Vibe 2.png") {
+    return styles.photoRightLow;
+  }
+
+  if (file === "Alara dashboard 3.png") {
+    return `${styles.photoRight} ${styles.photoGrow10}`;
+  }
+
+  if (
+    file === "Yudaev's course 2.png" ||
+    file === "Alara dashboard 2.png" ||
+    file === "DDC 2.png"
+  ) {
+    return styles.photoRight;
+  }
+
+  return "";
 }
 
 function ProjectPager({

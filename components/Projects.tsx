@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { groupProjectsByYear, projects, type Project } from "@/data/projects";
+import { IMAGE_QUALITY } from "@/lib/image";
 import { ProjectItem } from "./ProjectItem";
 import { Reveal } from "./Reveal";
 import styles from "./Projects.module.css";
@@ -91,6 +92,8 @@ function R5Studio() {
               alt="R5 Studio"
               width={5586}
               height={1092}
+              quality={IMAGE_QUALITY}
+              sizes="(max-width: 800px) 100vw, 16.5rem"
               className={styles.logo}
             />
           </h3>

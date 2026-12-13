@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { IMAGE_QUALITY } from "@/lib/image";
 import styles from "./ImagePlaceholder.module.css";
 
 type Tone = "light" | "mid" | "dark";
@@ -38,6 +39,7 @@ export function ImagePlaceholder({
           src={src}
           alt={alt ?? label}
           fill
+          quality={IMAGE_QUALITY}
           sizes="(max-width: 800px) 100vw, 42vw"
           className={styles.image}
           style={objectPosition ? { objectPosition } : undefined}

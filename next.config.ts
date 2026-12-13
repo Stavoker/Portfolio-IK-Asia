@@ -7,6 +7,10 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: path.resolve(process.cwd()),
   },
+  images: {
+    formats: ["image/avif", "image/webp"],
+    qualities: [85],
+  },
 };
 
 export default nextConfig;
